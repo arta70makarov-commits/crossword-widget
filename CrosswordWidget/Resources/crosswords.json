@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "mini-01",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "ТИГР",
+      "ИГРЫ",
+      "ГРОБ",
+      "РАМА"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Полосатый хищник из тайги"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Олимпийские состязания"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Ящик для погребения"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Обрамление картины"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Большая кошка с полосатой шубой"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Занятие по правилам, например шахматы"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Раскат в грозовом небе"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Обитательница аквариума"
+      }
+    ]
+  },
+  {
+    "id": "mini-02",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "КЛУБ",
+      "ЛИРА",
+      "УГОН",
+      "БАНК"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Сообщество по интересам"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Древний струнный инструмент"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Кража автомобиля"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Учреждение, где хранят вклады"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Место для танцев и встреч"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Союз государств или спортивных команд"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Ущерб от удара"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Место, где можно взять кредит"
+      }
+    ]
+  },
+  {
+    "id": "mini-03",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "СТУК",
+      "ПЕРО",
+      "ОМАР",
+      "РАНА"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Короткий звук от удара в дверь"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Им пишут чернилами"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Крупный морской рак, деликатес"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Ссадина или порез на коже"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Словесный поединок на тему"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Предмет разговора или сочинения"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Химический элемент с символом U"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Наружный слой ствола дерева"
+      }
+    ]
+  },
+  {
+    "id": "mini-04",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "ЛИТР",
+      "ИГРА",
+      "ТРОН",
+      "РАСА"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Единица объёма жидкости"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Развлечение по правилам"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Кресло монарха"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Исторически сложившаяся группа людей"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Тысяча миллилитров"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Шахматы или футбол"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Толстый стальной канат"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Повреждение тканей после пореза"
+      }
+    ]
+  },
+  {
+    "id": "mini-05",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "ПЛОД",
+      "ЛИСА",
+      "ОРЕЛ",
+      "ДАЛИ"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Сочный результат созревания"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Рыжая плутовка из сказок"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Гордая хищная птица"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Просторы, уходящие за горизонт"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Яблоко или груша с точки зрения ботаники"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Валюта Турции"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Упрямый родственник лошади"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Бескрайние горизонты"
+      }
+    ]
+  },
+  {
+    "id": "mini-06",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "КЛУБ",
+      "АУРА",
+      "ДЖАЗ",
+      "РАНА"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Кружок по интересам"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Ореол вокруг человека"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Музыкальный стиль с импровизацией"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Больное место после пореза"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Отдельная сцена из фильма"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Последствие дождя на асфальте"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Радиоактивный металл для атомных реакторов"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Склад для хранения товаров"
+      }
+    ]
+  },
+  {
+    "id": "mini-07",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "ПАРК",
+      "УЗОР",
+      "НОГА",
+      "ШТАБ"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Место для прогулок и аттракционов"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Рисунок из повторяющихся элементов"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Конечность для ходьбы"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Орган управления войсками"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Коктейль с соком и ромом"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Газ с химическим символом N"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Твёрдые выросты на голове оленя"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Морской родственник рака"
+      }
+    ]
+  },
+  {
+    "id": "mini-08",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "РОСА",
+      "ОБЕТ",
+      "ТЕЛО",
+      "АТОМ"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Утренние капли на траве"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Торжественное обещание"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Физическая оболочка человека"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Мельчайшая частица вещества"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Военное подразделение"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Клятва перед алтарём"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Деревня с хозяйством"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Состоит из ядра и электронов"
+      }
+    ]
+  },
+  {
+    "id": "mini-09",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "ПУЛЯ",
+      "УКАЗ",
+      "СОВЫ",
+      "КЛЫК"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Снаряд для стрельбы из пистолета"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Распоряжение президента"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Ночные птицы с огромными глазами"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Острый зуб хищника"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Запуск двигателя"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Инъекция шприцем"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Потоки раскалённой магмы"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Орган речи"
+      }
+    ]
+  },
+  {
+    "id": "mini-10",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "ПИСК",
+      "УДАР",
+      "СОНИ",
+      "КЛИК"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Тонкий высокий звук"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Резкое столкновение"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Любители поспать (разг.)"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Нажатие кнопки мыши"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Начало работы двигателя"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Языческий истукан"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Зимний транспорт для катания с гор"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Очень громкий голос"
+      }
+    ]
+  },
+  {
+    "id": "mini-11",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "ГРОМ",
+      "НОТА",
+      "ОТЕК",
+      "МАКИ"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Раскат в грозовом небе"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Знак на пятилинейном стане"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Опухоль от скопления жидкости"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Красные цветы, дающие семена для выпечки"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Маленький бородатый житель пещер в сказках"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Подразделение солдат"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Припухлость после ушиба"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Цветы, из коробочек которых получают семена"
+      }
+    ]
+  },
+  {
+    "id": "mini-12",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "НОТА",
+      "ОТЕК",
+      "ШЕСТ",
+      "АКТЫ"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Звук определённой высоты"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Скопление жидкости в тканях"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Длинная палка для прыжков"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Официальные документы"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Груз, который несут на себе"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Припухлость от ушиба"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Задание с вариантами ответов"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Бумаги, составленные по итогам проверки"
+      }
+    ]
+  },
+  {
+    "id": "mini-13",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "ОСПА",
+      "ТОЛК",
+      "ЕНОТ",
+      "КИТЫ"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Болезнь, оставляющая рубцы на коже"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Смысл и польза (разг.)"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Полосатый зверёк, любящий полоскать еду"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Самые крупные морские животные"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Опухоль из-за скопления жидкости"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Лежебоки, любящие поспать"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Связанные брёвна для сплава"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Официальные бумаги"
+      }
+    ]
+  },
+  {
+    "id": "mini-14",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "КНУТ",
+      "НОРА",
+      "УГОН",
+      "ТАНК"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Хлыст для погонщика"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Жилище лисы или барсука"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Преступление с автомобилем"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Бронированная боевая машина"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Длинный хлыст"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Нижняя конечность человека"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Ущерб от удара"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Большая ёмкость для жидкости"
+      }
+    ]
+  },
+  {
+    "id": "mini-15",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "ТРУС",
+      "РУКИ",
+      "УКОЛ",
+      "ПИЛА"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Тот, кто всего боится"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Конечности с пальцами"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Болезненная инъекция"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Инструмент с зубьями для распила дров"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Бездыханное тело"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Чем хлопают в ладоши"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Колкое замечание в адрес собеседника"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Физическая мощь"
+      }
+    ]
+  },
+  {
+    "id": "mini-16",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "ТРУС",
+      "РОГА",
+      "УГОН",
+      "ДАЛИ"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Человек, легко поддающийся страху"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Твёрдые выросты на голове оленя"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Незаконное завладение автомобилем"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Просторы до самого горизонта"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Работа, требующая усилий"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Оружие быка"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Место, где сходятся две стены"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Зимний транспорт для катания с гор"
+      }
+    ]
+  },
+  {
+    "id": "mini-17",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "УПОР",
+      "ГУБА",
+      "ОТЕК",
+      "НИТИ"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Настойчивость в достижении цели"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Подвижная часть рта"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Припухлость тканей"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Тонкие волокна для шитья"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Похищение автомобиля"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Дороги и железнодорожные ветки"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Торжественное обещание"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Речные обитатели с клешнями"
+      }
+    ]
+  },
+  {
+    "id": "mini-18",
+    "title": "Мини-кроссворд",
+    "size": 4,
+    "solution": [
+      "ПРУД",
+      "ЛАДЫ",
+      "ОМАР",
+      "ДАРЫ"
+    ],
+    "clues": [
+      {
+        "number": 1,
+        "direction": "across",
+        "row": 0,
+        "col": 0,
+        "text": "Небольшой водоём со стоячей водой"
+      },
+      {
+        "number": 5,
+        "direction": "across",
+        "row": 1,
+        "col": 0,
+        "text": "Порожки на грифе гитары"
+      },
+      {
+        "number": 6,
+        "direction": "across",
+        "row": 2,
+        "col": 0,
+        "text": "Морской рак с большой клешнёй"
+      },
+      {
+        "number": 7,
+        "direction": "across",
+        "row": 3,
+        "col": 0,
+        "text": "Подарки или подношения"
+      },
+      {
+        "number": 1,
+        "direction": "down",
+        "row": 0,
+        "col": 0,
+        "text": "Сочный результат созревания"
+      },
+      {
+        "number": 2,
+        "direction": "down",
+        "row": 0,
+        "col": 1,
+        "text": "Обрамление зеркала или картины"
+      },
+      {
+        "number": 3,
+        "direction": "down",
+        "row": 0,
+        "col": 2,
+        "text": "Резкий толчок или звук"
+      },
+      {
+        "number": 4,
+        "direction": "down",
+        "row": 0,
+        "col": 3,
+        "text": "Отверстия в ткани или стене"
+      }
+    ]
+  }
+]
