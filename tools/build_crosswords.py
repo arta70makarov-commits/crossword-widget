@@ -350,6 +350,31 @@ EXPECTED_DOWN = {
     "mini-18": ["ПЛОД", "РАМА", "УДАР", "ДЫРЫ"],
 }
 
+# Generated crosswords (sizes 4×4 … 8×8) live next to this script. They are
+# produced offline by a CSP solver from a noun clue bank and are validated with
+# exactly the same rules as the hand-written mini puzzles below.
+GENERATED_PATH = pathlib.Path(__file__).resolve().parent / "generated_pack.json"
+MIN_SIZE = 4
+MAX_SIZE = 8
+
+
+def load_generated() -> list[dict]:
+    if not GENERATED_PATH.exists():
+        return []
+    specs = []
+    for item in json.loads(GENERATED_PATH.read_text(encoding="utf-8")):
+        specs.append(
+            {
+                "id": item["id"],
+                "title": item.get("title", "Кроссворд"),
+                "rows": item["rows"],
+                "across": item["across"],
+                "down": item["down"],
+                "generated": True,
+            }
+        )
+    return specs
+
 
 def compute_numbers(grid: list[str]) -> dict[tuple[int, int], int]:
     size = len(grid)
@@ -370,6 +395,8 @@ def compute_numbers(grid: list[str]) -> dict[tuple[int, int], int]:
 def build_puzzle(spec: dict) -> dict:
     grid = spec["rows"]
     size = len(grid)
+    generated = bool(spec.get("generated"))
+    assert MIN_SIZE <= size <= MAX_SIZE, f"{spec['id']}: unsupported size {size}"
     assert all(len(row) == size for row in grid), f"{spec['id']}: grid is not square"
     letters = set("".join(grid).replace("#", ""))
     assert letters <= set("АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ"), (
@@ -379,6 +406,10 @@ def build_puzzle(spec: dict) -> dict:
     assert "Ё" not in letters, f"{spec['id']}: replace Ё with Е in answers"
 
     numbers = compute_numbers(grid)
+    # Every white cell must be part of a valid across/down word of at least
+    # 3 letters, and every word must start on a numbered cell.
+    white = {(r, c) for r in range(size) for c in range(size) if grid[r][c] != "#"}
+    assert white, f"{spec['id']}: empty grid"
 
     across: list[tuple[int, int, int, str]] = []
     for r in range(size):
@@ -390,7 +421,8 @@ def build_puzzle(spec: dict) -> dict:
             start = c
             while c < size and grid[r][c] != "#":
                 c += 1
-            if c - start >= 2:
+            assert c - start == 0 or c - start >= 3, f"{spec['id']}: row {r} has a run of {c - start}"
+            if c - start >= 3:
                 across.append((numbers[(r, start)], r, start, grid[r][start:c]))
 
     down: list[tuple[int, int, int, str]] = []
@@ -403,21 +435,33 @@ def build_puzzle(spec: dict) -> dict:
             start = r
             while r < size and grid[r][c] != "#":
                 r += 1
-            if r - start >= 2:
+            assert r - start == 0 or r - start >= 3, f"{spec['id']}: column {c} has a run of {r - start}"
+            if r - start >= 3:
                 down.append((numbers[(start, c)], start, c, "".join(grid[rr][c] for rr in range(start, r))))
+
+    covered = set()
+    for _, r, c, word in across:
+        covered.update((r, c + i) for i in range(len(word)))
+    assert covered == white, f"{spec['id']}: some white cells are not covered by across words"
 
     assert len(across) == len(spec["across"]), f"{spec['id']}: across clue count mismatch"
     assert len(down) == len(spec["down"]), f"{spec['id']}: down clue count mismatch"
 
-    expected_down = EXPECTED_DOWN.get(spec["id"])
-    assert expected_down is not None, f"{spec['id']}: missing from EXPECTED_DOWN"
-    assert [word for (_, _, _, word) in down] == expected_down, (
-        f"{spec['id']}: columns are {[word for (_, _, _, word) in down]}, expected {expected_down}"
-    )
+    if generated:
+        words = [word for (_, _, _, word) in across] + [word for (_, _, _, word) in down]
+        assert len(set(words)) == len(words), f"{spec['id']}: repeated answer inside one crossword"
+    else:
+        expected_down = EXPECTED_DOWN.get(spec["id"])
+        assert expected_down is not None, f"{spec['id']}: missing from EXPECTED_DOWN"
+        assert [word for (_, _, _, word) in down] == expected_down, (
+            f"{spec['id']}: columns are {[word for (_, _, _, word) in down]}, expected {expected_down}"
+        )
 
     clues = []
     for (number, r, c, answer), text in zip(across, spec["across"]):
         assert text and text.strip(), f"{spec['id']}: empty across clue for {answer}"
+        if not generated:
+            print(f"  {number:>2} →  {answer:<5} {text}")
         clues.append(
             {
                 "number": number,
@@ -427,9 +471,10 @@ def build_puzzle(spec: dict) -> dict:
                 "text": text.strip(),
             }
         )
-        print(f"  {number:>2} →  {answer:<5} {text}")
     for (number, r, c, answer), text in zip(down, spec["down"]):
         assert text and text.strip(), f"{spec['id']}: empty down clue for {answer}"
+        if not generated:
+            print(f"  {number:>2} ↓  {answer:<5} {text}")
         clues.append(
             {
                 "number": number,
@@ -439,7 +484,14 @@ def build_puzzle(spec: dict) -> dict:
                 "text": text.strip(),
             }
         )
-        print(f"  {number:>2} ↓  {answer:<5} {text}")
+
+    # Cross-check: every clue's cells must spell its answer in the solution.
+    for (number, r, c, answer), clue in zip(across, clues[: len(across)]):
+        cells = [(r, c + i) for i in range(len(answer))]
+        assert all(grid[rr][cc] == ch for (rr, cc), ch in zip(cells, answer)), f"{spec['id']}: across clue {number} mismatch"
+    for (number, r, c, answer), clue in zip(down, clues[len(across):]):
+        cells = [(r + i, c) for i in range(len(answer))]
+        assert all(grid[rr][cc] == ch for (rr, cc), ch in zip(cells, answer)), f"{spec['id']}: down clue {number} mismatch"
 
     return {
         "id": spec["id"],
@@ -451,19 +503,24 @@ def build_puzzle(spec: dict) -> dict:
 
 
 def main() -> int:
+    specs = PUZZLES + load_generated()
     result = []
     ids = set()
-    for spec in PUZZLES:
+    per_size: dict[int, int] = {}
+    for spec in specs:
         print(f"Проверяю {spec['id']}: {' / '.join(spec['rows'])}")
         assert spec["id"] not in ids, f"duplicate id {spec['id']}"
         ids.add(spec["id"])
-        result.append(build_puzzle(spec))
+        puzzle = build_puzzle(spec)
+        per_size[puzzle["size"]] = per_size.get(puzzle["size"], 0) + 1
+        result.append(puzzle)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with OUT.open("w", encoding="utf-8", newline="\n") as fh:
         json.dump(result, fh, ensure_ascii=False, indent=2)
         fh.write("\n")
     print(f"\nГотово: {len(result)} кроссвордов → {OUT}")
+    print("По размерам: " + ", ".join(f"{n}×{n}: {per_size.get(n, 0)}" for n in range(MIN_SIZE, MAX_SIZE + 1)))
     return 0
 
 

@@ -40,24 +40,34 @@ struct CrosswordWidgetView: View {
     var body: some View {
         GeometryReader { geometry in
             let size = geometry.size
-            let horizontalPadding: CGFloat = 12
-            let verticalPadding: CGFloat = 10
+            // 4×4 and 5×5 widgets keep the roomy original layout; 6×6 and especially
+            // 7×7 / 8×8 give the grid more space by tightening chrome and keyboard.
+            let gridSize = puzzle.size
+            let isCompact = gridSize >= 7
+            let isSix = gridSize == 6
+
+            let horizontalPadding: CGFloat = isCompact ? 8 : 12
+            let verticalPadding: CGFloat = isCompact ? 8 : 10
             let contentWidth: CGFloat = max(0, size.width - horizontalPadding * 2)
             let contentHeight: CGFloat = max(0, size.height - verticalPadding * 2)
 
-            let rowGap: CGFloat = 5
+            let rowGap: CGFloat = isCompact ? 3 : (isSix ? 4 : 5)
             let topBarHeight: CGFloat = 22
-            let clueHeight: CGFloat = min(42, max(38, size.height * 0.108))
-            let keyGap: CGFloat = 3
-            let keyHeight: CGFloat = min(29, max(22, size.height * 0.071))
+            let baseClueHeight: CGFloat = min(42, max(38, size.height * 0.108))
+            let clueHeight: CGFloat = isCompact ? 32 : (isSix ? 36 : baseClueHeight)
+            let keyGap: CGFloat = isCompact ? 2 : 3
+            let baseKeyHeight: CGFloat = min(29, max(22, size.height * 0.071))
+            let keyHeight: CGFloat = isCompact ? min(24, max(20, size.height * 0.06)) : (isSix ? 25 : baseKeyHeight)
             let keyboardHeight: CGFloat = keyHeight * 4 + keyGap * 3
 
-            let gridCount: CGFloat = CGFloat(max(puzzle.size, 1))
-            let cellSpacing: CGFloat = 2
+            let gridCount: CGFloat = CGFloat(max(gridSize, 1))
+            let cellSpacing: CGFloat = isCompact ? 1.5 : 2
             let gridSpace: CGFloat = contentHeight - topBarHeight - clueHeight - keyboardHeight - rowGap * 3
             let gridByWidth: CGFloat = (contentWidth - cellSpacing * (gridCount - 1)) / gridCount
             let gridByHeight: CGFloat = (gridSpace - cellSpacing * (gridCount - 1)) / gridCount
-            let cellSize: CGFloat = max(18, min(gridByWidth, gridByHeight, 52))
+            let maxCell: CGFloat = gridSize <= 4 ? 52 : 48
+            let minCell: CGFloat = isCompact ? 20 : 18
+            let cellSize: CGFloat = max(minCell, min(gridByWidth, gridByHeight, maxCell))
             let gridSide: CGFloat = cellSize * gridCount + cellSpacing * (gridCount - 1)
 
             let keyWidth: CGFloat = max(18, (contentWidth - keyGap * 7) / 8)
@@ -147,6 +157,11 @@ struct CrosswordWidgetView: View {
     private func clueCard(for direction: Direction) -> some View {
         let clue = puzzle.clue(at: state.selectedCell, direction: direction)
         let isActive = state.direction == direction
+        let compact = puzzle.size >= 7
+        let headerSize: CGFloat = compact ? 7 : 8
+        let textSize: CGFloat = compact ? 8 : 9
+        let horizontalInset: CGFloat = compact ? 4 : 6
+        let verticalInset: CGFloat = compact ? 2 : 3
         return Group {
             if let clue = clue {
                 Button(intent: SetDirectionIntent(direction: direction.rawValue)) {
@@ -155,19 +170,19 @@ struct CrosswordWidgetView: View {
                             Text("\(clue.number)")
                             Image(systemName: direction == .across ? "arrow.right" : "arrow.down")
                         }
-                        .font(.system(size: 8, weight: .heavy, design: .rounded))
+                        .font(.system(size: headerSize, weight: .heavy, design: .rounded))
                         .foregroundStyle(isActive ? Palette.accent : Palette.ink.opacity(0.5))
 
                         Text(clue.text)
-                            .font(.system(size: 9, weight: isActive ? .semibold : .regular, design: .rounded))
+                            .font(.system(size: textSize, weight: isActive ? .semibold : .regular, design: .rounded))
                             .foregroundStyle(Palette.ink.opacity(isActive ? 1 : 0.6))
                             .lineLimit(2)
                             .minimumScaleFactor(0.72)
                             .multilineTextAlignment(.leading)
                             .frame(maxWidth: .infinity, alignment: .leading)
                     }
-                    .padding(.horizontal, 6)
-                    .padding(.vertical, 3)
+                    .padding(.horizontal, horizontalInset)
+                    .padding(.vertical, verticalInset)
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
                     .background(
                         isActive ? Palette.accent.opacity(0.16) : Palette.ink.opacity(0.055),
@@ -217,26 +232,28 @@ struct CrosswordWidgetView: View {
     private func cellView(index: Int, cellSize: CGFloat, isSelected: Bool, isInActiveWord: Bool) -> some View {
         let row = index / puzzle.size
         let col = index % puzzle.size
+        let cellRadius: CGFloat = min(5, max(3, cellSize * 0.2))
+        let isTiny = cellSize < 30
         if puzzle.isBlocked(row: row, col: col) {
-            RoundedRectangle(cornerRadius: 3, style: .continuous)
+            RoundedRectangle(cornerRadius: min(3, cellRadius), style: .continuous)
                 .fill(Palette.ink.opacity(0.82))
                 .frame(width: cellSize, height: cellSize)
         } else {
             Button(intent: SelectCellIntent(index: index)) {
                 ZStack(alignment: .topLeading) {
-                    RoundedRectangle(cornerRadius: 5, style: .continuous)
+                    RoundedRectangle(cornerRadius: cellRadius, style: .continuous)
                         .fill(cellFill(isSelected: isSelected, isInActiveWord: isInActiveWord))
-                    RoundedRectangle(cornerRadius: 5, style: .continuous)
+                    RoundedRectangle(cornerRadius: cellRadius, style: .continuous)
                         .strokeBorder(
                             isSelected ? Palette.accent : Palette.ink.opacity(0.16),
                             lineWidth: isSelected ? 1.5 : 1
                         )
                     if let number = puzzle.startNumber(at: index) {
                         Text("\(number)")
-                            .font(.system(size: max(6, cellSize * 0.22), weight: .bold, design: .rounded))
+                            .font(.system(size: max(5.5, cellSize * 0.23), weight: .bold, design: .rounded))
                             .foregroundStyle(isSelected ? Color.white.opacity(0.8) : Palette.ink.opacity(0.45))
-                            .padding(.top, 2)
-                            .padding(.leading, 3)
+                            .padding(.top, isTiny ? 1 : 2)
+                            .padding(.leading, isTiny ? 1.5 : 3)
                     }
                     Text(letter(at: index))
                         .font(.system(size: cellSize * 0.54, weight: .bold, design: .rounded))
@@ -246,7 +263,7 @@ struct CrosswordWidgetView: View {
                         .frame(width: cellSize, height: cellSize, alignment: .center)
                 }
                 .frame(width: cellSize, height: cellSize)
-                .contentShape(RoundedRectangle(cornerRadius: 5, style: .continuous))
+                .contentShape(RoundedRectangle(cornerRadius: cellRadius, style: .continuous))
             }
             .buttonStyle(.plain)
         }
